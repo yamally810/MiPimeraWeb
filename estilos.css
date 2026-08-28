@@ -1,0 +1,34 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color:lightgray;
+}
+
+h1{
+    color: blue;
+}
+
+p{
+    font-size: 18px;
+}
+
+
+/*aplicación de estilos a mi imagen*/
+img{
+    width:250px;
+    border-radius: 20px;
+}
+
+/*aplicamos estilos a los elementos q tengan la clase tarjeta*/
+
+.tarjeta{
+    background-color: rgb(230, 212, 180);
+
+    
+    padding: 20px;
+
+    /*creamos un espacio al rededor de la tarjeta*/
+    margin: 20px;
+    border-radius: 20px;
+}
+
